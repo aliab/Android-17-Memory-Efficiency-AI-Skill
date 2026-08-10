@@ -69,32 +69,3 @@ SKILL_DIR=plugins/android-memory-efficiency/skills/android-memory-efficiency
 # on-device: impose a 256 MB limit and watch for a limiter kill
 "$SKILL_DIR/scripts/simulate_limit.sh" com.example.app 256
 ```
-
-## Repository layout
-
-```
-.
-├── .claude-plugin/
-│   └── marketplace.json                     # ← makes this repo a marketplace
-├── plugins/
-│   └── android-memory-efficiency/
-│       ├── .claude-plugin/
-│       │   └── plugin.json                  # ← plugin manifest
-│       └── skills/
-│           └── android-memory-efficiency/   # ← the actual skill
-│               ├── SKILL.md                 #   Claude Code skill (frontmatter)
-│               ├── AGENTS.md                #   same instructions for other agents
-│               ├── references/              #   six deep-dive Markdown files
-│               └── scripts/                 #   audit.sh, simulate_limit.sh
-└── README.md
-```
-
-## Adding your own plugin to this marketplace
-
-1. Create `plugins/<your-plugin>/` with a `.claude-plugin/plugin.json` manifest.
-2. Add an entry to `.claude-plugin/marketplace.json` under `plugins`.
-3. Commit and push — users can `/plugin install <your-plugin>@android-memory-efficiency-marketplace`.
-
-## License
-
-See the repository for license details.
