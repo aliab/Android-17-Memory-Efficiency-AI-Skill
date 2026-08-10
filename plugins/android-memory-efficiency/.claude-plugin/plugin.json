@@ -1,0 +1,11 @@
+{
+  "name": "android-memory-efficiency",
+  "version": "1.0.0",
+  "description": "Audit and fix an Android app's memory usage so it survives Android 17 per-app memory limits.",
+  "author": {
+    "name": "Ali Abdolahi"
+  },
+  "skills": [
+    "./skills/android-memory-efficiency"
+  ]
+}

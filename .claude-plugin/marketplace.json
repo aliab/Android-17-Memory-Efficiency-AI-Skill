@@ -1,0 +1,35 @@
+{
+  "name": "android-memory-efficiency-marketplace",
+  "owner": {
+    "name": "Ali Abdolahi",
+    "email": "ali.abdolahi@gmail.com"
+  },
+  "metadata": {
+    "description": "AI agent skills for auditing and fixing Android app memory usage ahead of Android 17 per-app memory limits.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "android-memory-efficiency",
+      "source": "./plugins/android-memory-efficiency",
+      "description": "Audit and fix an Android app's memory usage so it survives Android 17 per-app memory limits. Covers R8 full-mode, bitmap/image memory, leak detection (LeakCanary), onTrimMemory, and ProfilingManager field observability.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ali Abdolahi"
+      },
+      "keywords": [
+        "android",
+        "android-17",
+        "memory",
+        "memory-limiter",
+        "outofmemoryerror",
+        "leakcanary",
+        "r8",
+        "proguard",
+        "bitmap",
+        "ontrimMemory",
+        "profilingmanager"
+      ]
+    }
+  ]
+}
